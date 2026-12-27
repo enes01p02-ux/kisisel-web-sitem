@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim - Kişisel Web Sitem</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-alani">
+            <img src="resimler/logo.png" alt="Site Logosu">
+            <h1>Enes Söğüt / Kişisel Web Sitem<span id="canli-saat"></span></h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Anasayfa</a></li>
+                <li><a href="hakkimda.html">Hakkımda</a></li>
+                <li><a href="hobilerim.html">Hobilerim</a></li>
+                <li><a href="iletisim.html" class="aktif">İletişim</a></li>
+                
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>İletişim</h2>
+        <p>Aşağıdaki tablo üzerinden iletişim bilgilerime ulaşabilir veya mesaj formunu doldurabilirsiniz.</p>
+
+        <!-- İletişim Bilgileri ve Form Tablo İçerisinde -->
+        <form id="iletisimFormu" onsubmit="return formuKontrolEt(event)" onreset="return formuTemizle()">
+            <table class="bilgi-tablosu">
+                <tr>
+                    <th colspan="2">İletişim Bilgileri</th>
+                </tr>
+                <tr>
+                    <td><strong>E-Posta:</strong></td>
+                    <td>enes01sgt61@gmail.com</td>
+                </tr>
+                <tr>
+                    <td><strong>Şehir:</strong></td>
+                    <td>İstanbul, Türkiye</td>
+                </tr>
+                <tr>
+                    <th colspan="2">Ziyaretçi İletişim Formu</th>
+                </tr>
+                <tr>
+                    <td><label for="adsoyad">Ad - Soyad:</label></td>
+                    <td><input type="text" id="adsoyad" name="adsoyad" placeholder="Adınız ve Soyadınız"></td>
+                </tr>
+                <tr>
+                    <td><label for="email">E-Posta:</label></td>
+                    <td><input type="email" id="email" name="email" placeholder="ornek@mail.com"></td>
+                </tr>
+                <tr>
+                    <td>Cinsiyet:</td>
+                    <td>
+                        <input type="radio" id="erkek" name="cinsiyet" value="Erkek">
+                        <label for="erkek">Erkek</label>
+                        &nbsp;&nbsp;
+                        <input type="radio" id="kadin" name="cinsiyet" value="Kadın">
+                        <label for="kadin">Kadın</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="mesaj">Mesajınız (50x300px):</label></td>
+                    <td><textarea id="mesaj" name="mesaj" class="mesaj-alani" placeholder="Mesajınızı buraya yazın..."></textarea></td>
+                </tr>
+                <tr>
+                    <td>İşlemler:</td>
+                    <td>
+                        <button type="submit" class="btn btn-gonder">Gönder</button>
+                        <button type="reset" class="btn btn-temizle">Temizle</button>
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </main>
+
+    <footer>
+        <hr>
+        <p>&copy; 2026 Tüm Hakları Saklıdır. | 11. Sınıf Web Tasarım Performans Ödevi</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
